@@ -1,0 +1,44 @@
+                                            precision    recall  f1-score   support
+
+                                Apple Scab       1.00      0.99      0.99       630
+                           Apple Black Rot       1.00      1.00      1.00       621
+                          Apple Cedar Rust       1.00      1.00      1.00       275
+                             Apple Healthy       0.99      1.00      0.99      1645
+                         Blueberry Healthy       1.00      1.00      1.00      1502
+                     Cherry Powdery Mildew       1.00      1.00      1.00      1052
+                            Cherry Healthy       1.00      1.00      1.00       854
+Corn Cercospora Leaf Spot / Gray Leaf Spot       0.99      0.88      0.93       513
+                          Corn Common Rust       1.00      1.00      1.00      1192
+                 Corn Northern Leaf Blight       0.94      0.99      0.97       985
+                              Corn Healthy       1.00      1.00      1.00      1162
+                           Grape Black Rot       1.00      1.00      1.00      1180
+                Grape Esca (Black Measles)       1.00      1.00      1.00      1383
+  Grape Leaf Blight (Isariopsis Leaf Spot)       1.00      1.00      1.00      1076
+                             Grape Healthy       1.00      1.00      1.00       423
+    Orange Haunglongbing (Citrus Greening)       1.00      1.00      1.00      5507
+                      Peach Bacterial Spot       1.00      1.00      1.00      2297
+                             Peach Healthy       0.99      1.00      0.99       360
+                Pepper Bell Bacterial Spot       1.00      0.99      1.00       997
+                       Pepper Bell Healthy       1.00      1.00      1.00      1478
+                       Potato Early Blight       1.00      1.00      1.00      1000
+                        Potato Late Blight       0.99      0.99      0.99      1000
+                            Potato Healthy       0.99      0.98      0.99       152
+                         Raspberry Healthy       1.00      1.00      1.00       371
+                           Soybean Healthy       1.00      1.00      1.00      5090
+                     Squash Powdery Mildew       1.00      1.00      1.00      1835
+                    Strawberry Leaf Scorch       1.00      1.00      1.00      1109
+                        Strawberry Healthy       1.00      1.00      1.00       456
+                     Tomato Bacterial Spot       0.99      0.99      0.99      2127
+                       Tomato Early Blight       0.98      0.98      0.98      1000
+                        Tomato Late Blight       0.98      0.99      0.99      1909
+                          Tomato Leaf Mold       0.99      1.00      1.00       952
+                 Tomato Septoria Leaf Spot       0.99      0.99      0.99      1771
+                       Tomato Spider Mites       0.99      0.99      0.99      1676
+                        Tomato Target Spot       0.99      0.98      0.98      1404
+             Tomato Yellow Leaf Curl Virus       1.00      1.00      1.00      5357
+                       Tomato Mosaic Virus       0.99      1.00      1.00       373
+                            Tomato Healthy       1.00      1.00      1.00      1591
+
+                                  accuracy                           0.99     54305
+                                 macro avg       0.99      0.99      0.99     54305
+                              weighted avg       0.99      0.99      0.99     54305

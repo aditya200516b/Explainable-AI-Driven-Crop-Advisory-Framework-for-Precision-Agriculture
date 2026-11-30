@@ -1,0 +1,13 @@
+               precision    recall  f1-score   support
+
+      Compost       0.78      0.83      0.80       199
+          DAP       0.96      0.93      0.94       584
+          MOP       0.87      0.89      0.88       282
+          NPK       0.76      0.71      0.74       128
+          SSP       0.13      0.08      0.10        37
+         Urea       0.97      0.94      0.95       620
+Zinc Sulphate       0.64      0.83      0.72       150
+
+     accuracy                           0.88      2000
+    macro avg       0.73      0.74      0.73      2000
+ weighted avg       0.88      0.88      0.88      2000
